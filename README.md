@@ -1,5 +1,44 @@
 # 💫 About Me:
-🎓 Final Year Student<br>I am a final year student passionate about building practical solutions<br> and expanding my technical and professional skills.<br>🔭 I’m currently working on:<br>My final year project focused on solving real-world problems using modern technologies. I am also <br>improving my portfolio and strengthening my problem-solving skills.<br>🤝 I’m looking to collaborate on:<br>Innovative projects related to web development, software development, <br>data analysis, or any impactful tech-based solutions.<br>🆘 I’m looking for help with:<br>Advanced project optimization, industry best practices, and guidance on career growth <br>and placement opportunities.<br>🌱 I’m currently learning:<br>Advanced programming concepts, system design basics, and industry-relevant tools <br>to prepare for professional roles.<br>💬 Ask me about:<br>My final year project, internships, academic journey, teamwork experiences, <br>and technical skills.<br>⚡ Fun fact:<br>I enjoy learning new technologies and turning ideas into working projects!
+
+🎓 **Recent BCA Graduate (2026)** passionate about **Data Analytics, Business Intelligence, and Software Development**. I enjoy transforming raw data into actionable insights and building practical, real-world solutions using modern technologies.
+
+🔭 **Currently Working On:**
+
+* Building end-to-end **Data Analytics** projects using **SQL, Python, Power BI, React, and TypeScript**.
+* Expanding my portfolio with interactive dashboards and AI-powered analytics applications.
+* Strengthening my problem-solving and analytical skills through real-world datasets.
+
+🤝 **Looking to Collaborate On:**
+
+* Data Analytics & Business Intelligence projects
+* Dashboard Development
+* Python & SQL applications
+* Open-source projects
+* AI-powered business solutions
+
+🌱 **Currently Learning:**
+
+* Advanced SQL & Database Optimization
+* Power BI (DAX & Data Modeling)
+* Data Visualization & Storytelling
+* React & TypeScript
+* AI-assisted Analytics and Business Intelligence
+
+💬 **Ask Me About:**
+
+* SQL & Database Design
+* Python for Data Analysis
+* Power BI Dashboards
+* Exploratory Data Analysis (EDA)
+* Business Analytics Projects
+* React & TypeScript Development
+
+🎯 **Career Goal:**
+Actively seeking **Data Analyst**, **Business Analyst**, or **Business Intelligence Analyst** opportunities where I can leverage data to solve business problems and support data-driven decision-making.
+
+⚡ **Fun Fact:**
+I enjoy turning complex datasets into interactive dashboards and discovering meaningful insights that help drive better business decisions.
+
 
 
 ## 🌐 Socials:
